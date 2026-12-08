@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work-Term Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h1 class="brand">Work-Term Desk</h1>
+    <p class="brand-sub">Co-op placements, from posting to completion</p>
+    <nav aria-label="Sections">
+      <a href="#students">Students</a>
+      <a href="#employers">Employers</a>
+      <a href="#coordinators">Coordinators</a>
+      <a href="#reports">Reports</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <! STUDENTS !>
+    <section id="students">
+      <h2>Students</h2>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Browse open positions</h3>
+          <p>See every approved position that still has openings.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="view_open_positions">
+          <button type="submit">Show open positions</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Search positions</h3>
+          <p>Filter approved positions by location and minimum hourly wage.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="search_positions">
+          <label>Location
+            <input type="text" name="location" placeholder="Moncton" required>
+          </label>
+          <label>Minimum wage ($/hour)
+            <input type="number" name="min_wage" min="0" step="0.50" value="20" required>
+          </label>
+          <button type="submit">Search</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Track my applications</h3>
+          <p>Check the application and interview status of each application you submitted.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="track_applications">
+          <label>Student ID
+            <input type="number" name="student_id" min="1" placeholder="3" required>
+          </label>
+          <button type="submit">Show my applications</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Upcoming interviews</h3>
+          <p>List the interviews you have scheduled and who to contact.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="upcoming_interviews">
+          <label>Student ID
+            <input type="number" name="student_id" min="1" placeholder="8" required>
+          </label>
+          <button type="submit">Show interviews</button>
+        </form>
+      </div>
+    </section>
+
+    <! EMPLOYERS !>
+    <section id="employers">
+      <h2>Employers</h2>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Update organization profile</h3>
+          <p>Change the contact person and contact details we keep on file.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="update_profile">
+          <label>Employer ID
+            <input type="number" name="employer_id" min="1" placeholder="1" required>
+          </label>
+          <label>Contact person
+            <input type="text" name="contact_person" required>
+          </label>
+          <label>Contact email or phone
+            <input type="text" name="contact_info" required>
+          </label>
+          <button type="submit">Save profile</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Post a new position</h3>
+          <p>New postings wait for coordinator approval before students can see them.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="submit_position">
+          <label>Employer ID
+            <input type="number" name="employer_id" min="1" placeholder="1" required>
+          </label>
+          <label>Job title
+            <input type="text" name="job_title" required>
+          </label>
+          <label>Location
+            <input type="text" name="location" required>
+          </label>
+          <label>Wage ($/hour)
+            <input type="number" name="salary_wage" min="0" step="0.25" required>
+          </label>
+          <label>Number of openings
+            <input type="number" name="number_of_openings" min="1" value="1" required>
+          </label>
+          <label>Semester
+            <select name="semester_offered" required>
+              <option>Winter 2026</option>
+              <option>Summer 2026</option>
+              <option>Fall 2026</option>
+            </select>
+          </label>
+          <button type="submit">Submit posting</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Review applicants</h3>
+          <p>See every student who applied to your positions, best GPA first.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="review_applicants">
+          <label>Employer ID
+            <input type="number" name="employer_id" min="1" placeholder="1" required>
+          </label>
+          <button type="submit">Show applicants</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>View successful hires</h3>
+          <p>List the students your organization has hired.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="view_hires">
+          <label>Employer ID
+            <input type="number" name="employer_id" min="1" placeholder="2" required>
+          </label>
+          <button type="submit">Show hires</button>
+        </form>
+      </div>
+    </section>
+
+    <! COORDINATORS !>
+    <section id="coordinators">
+      <h2>Coordinators</h2>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Postings awaiting approval</h3>
+          <p>List every position that has not been approved or rejected yet.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="pending_positions">
+          <button type="submit">Show pending postings</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Approve or reject a posting</h3>
+          <p>Record your decision. Approved postings become visible to students.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="decide_position">
+          <label>Position ID
+            <input type="number" name="position_id" min="1" placeholder="8" required>
+          </label>
+          <label>Your coordinator ID
+            <input type="number" name="coordinator_id" min="1" placeholder="2" required>
+          </label>
+          <fieldset>
+            <legend>Decision</legend>
+            <label class="inline"><input type="radio" name="decision" value="Approved" checked> Approve</label>
+            <label class="inline"><input type="radio" name="decision" value="Rejected"> Reject</label>
+          </fieldset>
+          <button type="submit">Save decision</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Work-term progress</h3>
+          <p>Compare each student's completed work terms with the 3 required.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="work_term_progress">
+          <button type="submit">Show progress</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Students behind on requirements</h3>
+          <p>Find students who have not yet completed 3 work terms.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="unmet_requirements">
+          <button type="submit">Show students</button>
+        </form>
+      </div>
+    </section>
+
+    <! REPORTS !>
+    <section id="reports">
+      <h2>Reports</h2>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Employer participation</h3>
+          <p>Positions posted, positions approved and students hired, by employer.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="employer_participation">
+          <button type="submit">Run report</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Student placement rates</h3>
+          <p>The share of students hired for at least one position, by program.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="placement_rates">
+          <button type="submit">Run report</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Positions per semester</h3>
+          <p>How many positions were posted each semester, and how many were filled.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="positions_per_semester">
+          <button type="submit">Run report</button>
+        </form>
+      </div>
+
+      <div class="task">
+        <div class="task-info">
+          <h3>Work-term completion rates</h3>
+          <p>The share of work terms completed, by program.</p>
+        </div>
+        <form class="task-form" action="process.php" method="post">
+          <input type="hidden" name="action" value="completion_rates">
+          <button type="submit">Run report</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
