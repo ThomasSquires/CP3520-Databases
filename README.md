@@ -5,4 +5,4 @@ Welcome to the repository for CP3520 Databases.
 
 - In the diagrams file you will find the activity diagrams.
 
-- In the WorkTermDesk folder you will find the HTML, CSS, SQL and PHP files.
+- In the WorkTermDesk folder you will find the HTML, CSS, SQL, PHP, DDL, and DML files.
