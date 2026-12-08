@@ -11,7 +11,7 @@
 
 - Unzip WorkTermDesk.zip and copy the WorkTermDesk folder to C:\xampp\htdocs\.
 - Open the XAMPP Control Panel and start Apache and MySQL.
-- Go to http://localhost/phpmyadmin and sign in with username root and a blank password (the XAMPP default).
+- Go to http://localhost/phpmyadmin and sign in with username root and a blank password.
 - Click Import and import sql/ProjectDDL.sql. This creates the database workterm_db and its sample data.
 - Click Import again and import sql/WebAppSetup.sql. This creates the website's database user.
 - Open http://localhost/WorkTermDesk/index.html.
