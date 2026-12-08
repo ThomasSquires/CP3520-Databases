@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="_RLk1F53PJW9rQsI5Psk">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YaM376_n1je_GIGDxIVE-27" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="410" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-28" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-27" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-31" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YaM376_n1je_GIGDxIVE-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Open Work-Term Desk" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-37" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YaM376_n1je_GIGDxIVE-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="View postings awaiting approval" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-33" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" x="-0.8718" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="330" />
+              <mxPoint x="800" y="660" />
+              <mxPoint x="595" y="660" />
+            </Array>
+            <mxPoint x="469.99999999999955" y="330" as="sourcePoint" />
+            <mxPoint x="595" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-34" connectable="0" parent="YaM376_n1je_GIGDxIVE-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.8939" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-36" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YaM376_n1je_GIGDxIVE-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-38" connectable="0" parent="YaM376_n1je_GIGDxIVE-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.4169" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-32" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Any pending postings?" vertex="1">
+          <mxGeometry height="80" width="80" x="385" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-44" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YaM376_n1je_GIGDxIVE-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Enter position ID, coordinator ID and decision" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-42" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="425" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-43" connectable="0" parent="YaM376_n1je_GIGDxIVE-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-48" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-49" connectable="0" parent="YaM376_n1je_GIGDxIVE-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.2219" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-39" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&#xa;Position and coordinator exist?&#xa;&#xa;" vertex="1">
+          <mxGeometry height="80" width="120" x="365" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-55" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YaM376_n1je_GIGDxIVE-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="View work-term progress for all students" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-52" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YaM376_n1je_GIGDxIVE-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Update position to Approved or Rejected" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-53" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YaM376_n1je_GIGDxIVE-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Show confirmation" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-51" edge="1" parent="1" source="YaM376_n1je_GIGDxIVE-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="540" />
+              <mxPoint x="750" y="440" />
+            </Array>
+            <mxPoint x="490" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Show error message" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="YaM376_n1je_GIGDxIVE-54" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="730" y="715" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
