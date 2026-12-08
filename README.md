@@ -1,4 +1,4 @@
-# CP3520-Databases
+# CP3520-Databases Project
 Welcome to the repository for CP3520 Databases.
 
 - In the instructions file you will find instructions on how to deploy the project in XAMPP, as well as any passwords.
