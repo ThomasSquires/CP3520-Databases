@@ -7,7 +7,7 @@
 - Host / Port:	127.0.0.1 / 3306
 - Website login:	None (no sign-in required)
 
-# Steps
+## Steps
 
 - Unzip WorkTermDesk.zip and copy the WorkTermDesk folder to C:\xampp\htdocs\.
 - Open the XAMPP Control Panel and start Apache and MySQL.
